@@ -323,5 +323,14 @@ They paste it in. Done.
 - Search, topics, emoji and markdown
 - No server to host.`,
     url: "https://x.com/tyler_amberry/status/2120617127568961879"
+  },
+  {
+    slug: "incredible",
+    title: "Incredible",
+    date: "2026-11-25",
+    source: "x",
+    summary: "Incredible",
+    body: `Incredible`,
+    url: "https://x.com/tyler_amberry/status/2125708737117904948"
   }
 ];
